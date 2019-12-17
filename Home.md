@@ -1,2 +1,3 @@
-![](images/github.jpg)
-Welcome to the paper-reading wiki!
+![](https://github.com/WangShaoRu/paper-reading/blob/master/images/github.png)
+
+# Welcome to the paper-reading wiki!
