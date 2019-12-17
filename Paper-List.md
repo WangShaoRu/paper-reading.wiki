@@ -1,5 +1,8 @@
 # Paper List
 
+## 2019.12.6
+
+
 ## 2019.11.28
 
 * [Bridging the Gap Between Anchor-based and Anchor-free Detection via Adaptive Training Sample Selection](https://arxiv.org/abs/1912.02424)  
