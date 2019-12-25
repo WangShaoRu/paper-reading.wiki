@@ -1,7 +1,7 @@
 # Paper List
 
 ## 2019.12.19
-* [Multiple Anchor Learning for Visual Object Detection]
+* [Multiple Anchor Learning for Visual Object Detection](https://arxiv.org/abs/1912.02252)
     Date: 2019.12.4  
     Topic: **Object Detection**  
     Rating: $\star\star\star$  
@@ -13,7 +13,7 @@
     * Anchor depression: To avoid choosing sub-optimal anchors, perturb the features of selected anchors to decrease their confidences.
 
 
-* [Mixture-Model-based Bounding Box Density Estimation for Object Detection]
+* [Mixture-Model-based Bounding Box Density Estimation for Object Detection](https://arxiv.org/abs/1911.12721)
     Date: 2019.11.28
     Topic: **Object Detection**  
     Rating: $\star\star\star$  
@@ -25,7 +25,7 @@
     * Sample RoIs from the mixture model to learning class probability (including background).
 
 
-* [Distance-IoU Loss: Faster and Better Learning for Bounding Box Regression]
+* [Distance-IoU Loss: Faster and Better Learning for Bounding Box Regression](https://arxiv.org/abs/1911.08287)
     Date: 2019.11.19  
     Topic: **Object Detection**  
     Rating: $\star\star$  
