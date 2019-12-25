@@ -1,11 +1,11 @@
 # Paper List
 
 ## 2019.12.19
-* [Multiple Anchor Learning for Visual Object Detection](https://arxiv.org/abs/1912.02252)
+* [Multiple Anchor Learning for Visual Object Detection](https://arxiv.org/abs/1912.02252)  
     Date: 2019.12.4  
     Topic: **Object Detection**  
     Rating: $\star\star\star$  
-    Intro: A new stategy for anchor-object matching and optimization
+    Intro: A new stategy for anchor-object matching and optimization  
     Authors&teams: Wei Ke (CMU)  
     Code:  
     Contributions:  
@@ -13,11 +13,11 @@
     * Anchor depression: To avoid choosing sub-optimal anchors, perturb the features of selected anchors to decrease their confidences.
 
 
-* [Mixture-Model-based Bounding Box Density Estimation for Object Detection](https://arxiv.org/abs/1911.12721)
-    Date: 2019.11.28
+* [Mixture-Model-based Bounding Box Density Estimation for Object Detection](https://arxiv.org/abs/1911.12721)  
+    Date: 2019.11.28  
     Topic: **Object Detection**  
     Rating: $\star\star\star$  
-    Intro: A mixture model to capture the distribution of bboxes
+    Intro: A mixture model to capture the distribution of bboxes  
     Authors&teams: Jaeyoung Yoo (Seoul National University)  
     Code:  
     Contributions:  
@@ -25,15 +25,15 @@
     * Sample RoIs from the mixture model to learning class probability (including background).
 
 
-* [Distance-IoU Loss: Faster and Better Learning for Bounding Box Regression](https://arxiv.org/abs/1911.08287)
+* [Distance-IoU Loss: Faster and Better Learning for Bounding Box Regression](https://arxiv.org/abs/1911.08287)  
     Date: 2019.11.19  
     Topic: **Object Detection**  
     Rating: $\star\star$  
-    Intro: Improvements to IoU and GIoU losses
+    Intro: Improvements to IoU and GIoU losses  
     Authors&teams: Zhaohui Zheng (Tianjin University)  
     Code: https://github.com/Zzh-tju/DIoU  
     Contributions:  
-    * Distance-IoU loss adds normalized distance between two bboxes to IoU loss, which achives faster convergence than IoU and GIoU losses.
+    * To achieve faster convergence, Distance-IoU loss adds normalized distance between two bboxes to IoU loss.
     * Complete IoU loss further considers the consistency of aspect ratios for two bboxes.
     * Deployed in NMS, DIoU loss is more robust than original NMS.
 
