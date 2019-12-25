@@ -1,5 +1,44 @@
 # Paper List
 
+## 2019.12.19
+* [Multiple Anchor Learning for Visual Object Detection]
+    Date: 2019.12.4  
+    Topic: **Object Detection**  
+    Rating: $\star\star\star$  
+    Intro: A new stategy for anchor-object matching and optimization
+    Authors&teams: Wei Ke (CMU)  
+    Code:  
+    Contributions:  
+    * Anchor selection: Construct an anchor bag for each gt object according to IoUs. Select top-scored anchors from each bag for learning, and the selection proportion is decreased with iterations.
+    * Anchor depression: To avoid choosing sub-optimal anchors, perturb the features of selected anchors to decrease their confidences.
+
+
+* [Mixture-Model-based Bounding Box Density Estimation for Object Detection]
+    Date: 2019.11.28
+    Topic: **Object Detection**  
+    Rating: $\star\star\star$  
+    Intro: A mixture model to capture the distribution of bboxes
+    Authors&teams: Jaeyoung Yoo (Seoul National University)  
+    Code:  
+    Contributions:  
+    * Propose a mixture model to capture the distribution of bbox coordinates.
+    * Sample RoIs from the mixture model to learning class probability (including background).
+
+
+* [Distance-IoU Loss: Faster and Better Learning for Bounding Box Regression]
+    Date: 2019.11.19  
+    Topic: **Object Detection**  
+    Rating: $\star\star$  
+    Intro: Improvements to IoU and GIoU losses
+    Authors&teams: Zhaohui Zheng (Tianjin University)  
+    Code: https://github.com/Zzh-tju/DIoU  
+    Contributions:  
+    * Distance-IoU loss adds normalized distance between two bboxes to IoU loss, which achives faster convergence than IoU and GIoU losses.
+    * Complete IoU loss further considers the consistency of aspect ratios for two bboxes.
+    * Deployed in NMS, DIoU loss is more robust than original NMS.
+
+
+
 ## 2019.12.6
 
 
