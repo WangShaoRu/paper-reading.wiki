@@ -2,6 +2,7 @@
 
 ## 2019.12.27
 * [Side-Aware Boundary Localization for More Precise Object Detection](https://arxiv.org/abs/1912.04260)  
+    ![](https://github.com/WangShaoRu/paper-reading/blob/master/images/SABL.png)
     Date: 2019.12.9  
     Topic: **Object Detection**  
     Rating: $\star\star\star$  
