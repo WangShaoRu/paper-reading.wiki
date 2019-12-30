@@ -10,7 +10,7 @@ Notice that this list is in **reverse chronological order**.
 Either **Chinese or English** is acceptable.  
 
 ## Intro for each field
-Title: Please attach the link of the article.
+* Title: Please attach the link of the article.
 * Date: The time of release.  
 * Topic: object detection, Instance segmentation, image classification, semantic segmentation, VOT, MOT, ReID, _etc._ (Make the topic **bold**.)
 * Rating: Recommendation rate.  
@@ -22,8 +22,9 @@ Title: Please attach the link of the article.
 * Intro: Introduce the article briefly (With as few words as possible).
 * Authors&teams: The authors and teams of this article (First author is OK unless necessary).
 * Code: Provide the link if the code has been released.
-* Contributions: List the contributions of the article.
+* Contributions&Methods: List the contributions of the article or the instrductions of the methods.
 * Discussions: Any other files related to this article.
+* Introducer: Your name.
  
 # Usage of Markdown
 
