@@ -22,6 +22,18 @@ Contributions:
 
 Introducer: LiZekun
 
+* [Dually Supervised Feature Pyramid for Object Detection and Segmentation](https://arxiv.org/abs/1912.03730)  
+    Date: 2019.12.31  
+    Topic: **Object Detection**  
+    Rating: $\star\star$  
+    Intro: A new method for FPN and classification and location  
+    Authors&teams: Fan Yang、Haibin Ling (Temple University, Philadelphia, USA)  
+    Code:  
+    Contributions&Methods:  
+    * An additional predict: There is an additional predict layer between the bottom-top and  top -bottom layer. 
+    * Decoupled head : The decoupled head separates the classification and regression tasks in hidden feature space, which is achieved by taking apart the shared two hidden layers with.  
+
+    Introducer: LiZekun
 ## 2019.12.27
 * [Side-Aware Boundary Localization for More Precise Object Detection](https://arxiv.org/abs/1912.04260)  
     ![](https://github.com/WangShaoRu/paper-reading/blob/master/images/SABL.png)
