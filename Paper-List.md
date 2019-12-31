@@ -3,7 +3,7 @@
 ## 2019.12.31
 
 - [AugFPN: Improving Multi-scale Feature Learning for Object Detection](https://arxiv.org/abs/1912.05384)  
-    Date: 2019.12.31  
+    Date: 2019.12.11  
     Topic: **Object Detection**  
     Rating: $\star\star$  
     Intro: A new pyramid structure based on FPN  
@@ -16,7 +16,7 @@
     Introducer: LiZekun
 
 * [Dually Supervised Feature Pyramid for Object Detection and Segmentation](https://arxiv.org/abs/1912.03730)  
-    Date: 2019.12.31  
+    Date: 2019.12.08  
     Topic: **Object Detection**  
     Rating: $\star\star$  
     Intro: A new method for FPN and classification and location  
