@@ -1,7 +1,8 @@
 # Paper List
 
 ## 2019.12.31
--[AugFPN: Improving Multi-scale Feature Learning for Object Detection](https://arxiv.org/abs/1912.05384)
+
+- [AugFPN: Improving Multi-scale Feature Learning for Object Detection](https://arxiv.org/abs/1912.05384)
 
 Date: 2019.12.31
 
