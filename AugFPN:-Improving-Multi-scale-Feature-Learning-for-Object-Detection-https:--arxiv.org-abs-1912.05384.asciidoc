@@ -1,0 +1,7 @@
+Date: 2019.12.31
+Topic: Object Detection
+Rating:
+Intro: A new stategy for anchor-object matching and optimization
+Authors&teams: Wei Ke (CMU)
+Code:
+https://arxiv.org/abs/1912.05384
