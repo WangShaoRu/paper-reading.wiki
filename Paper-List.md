@@ -6,7 +6,7 @@
 
 Date: 2019.12.31
 
-Topic: Object Detection
+Topic: **Object Detection**
 
 Rating: $\star\star$
 
