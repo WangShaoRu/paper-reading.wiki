@@ -1,5 +1,18 @@
 # Paper List
 
+##2020.01.03
+-[Scale Match for Tiny Person Detection Xuehui](https://arxiv.org/abs/1912.10664)
+    Date: 2019.12.23  
+    Topic: **Object Detection**  
+    Rating: $\star\star$  
+    Intro: A new benchmark of tiny person   
+    Authors&teams: Xuehui Yu (UCAS)  
+    Code: https://github.com/ucas-vg/TinyBenchmark
+    Contributions&Methods:
+Tiny person benchmark: absoluti size 18.0 which is 99.5 in coco
+Scale Match:A efficient scale transformation approach for tiny person detection by keeping the scale consistency between the TinyPerson and the extra dataset
+
+
 ## 2019.12.31
 
 - [AugFPN: Improving Multi-scale Feature Learning for Object Detection](https://arxiv.org/abs/1912.05384)  
