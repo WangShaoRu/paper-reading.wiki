@@ -9,10 +9,9 @@
     Intro: A new benchmark of tiny person   
     Authors&teams: Xuehui Yu (UCAS)  
     Code: https://github.com/ucas-vg/TinyBenchmark
-
     Contributions&Methods:
-Tiny person benchmark: absoluti size 18.0 which is 99.5 in coco
-Scale Match:A efficient scale transformation approach for tiny person detection by keeping the scale consistency between the TinyPerson and the extra dataset
+* Tiny person benchmark: absoluti size 18.0 which is 99.5 in coco
+* Scale Match:A efficient scale transformation approach for tiny person detection by keeping the scale consistency between the TinyPerson and the extra dataset
 
 
 ## 2019.12.31
