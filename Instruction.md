@@ -19,6 +19,7 @@ Either **Chinese or English** is acceptable.
      $\star\star\star$: Quite some noteworthy contributions, but no need for intensive reading.  
      $\star\star\star\star$: All researchers in this area need read this article carefully.  
      $\star\star\star\star\star$: Strongly recommend to all researchers in relevant area!  
+* Published in: Published in which conference or journal (arxiv is OK, but it's recommended to update later if the paper is accepted)  
 * Intro: Introduce the article briefly (With as few words as possible).
 * Authors&teams: The authors and teams of this article (First author is OK unless necessary).
 * Code: Provide the link if the code has been released.
