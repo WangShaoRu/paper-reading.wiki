@@ -2,23 +2,20 @@
 
 ## 2020.3.20
 * [PointINS: Point-based Instance Segmentation](https://arxiv.org/abs/2003.06148)  
-    ![]()
     Date: 2019.3.13
     Topic: **Object Detection**  
     Rating: $\star\star\star$  
-    Intro: 
-    Authors&teams:   
+    Intro: Instance segmentation using instance-aware convolution
+    Authors&teams: Lu Qi, Jian Sun, Jiaya Jia (The Chinese University of Hong Kong, MEGVII Technology, SmartMore)    
     Code: 
     Contributions&Methods:  
-    * Cascade mapping module: Apply cascade stages with coarse-to-fine mapping ratios to refine proposals. 
-    * IoU scoring module & Resampling scoring module: Fuse cls scores with predicted IoUs and outputs of a classifier trained with refined RoIs & negative RoIs.
+    * The instance-agnostic feature is generated from single-point feature by channel up-scaling and depth-to-space. The instance-aware weight is obtained using the predicted bbox information. Convolve the instance-agnostic feature with the instance-aware weight for mask prediction.
 
     Introducer: Yangli
 
 
 ## 2020.3.13
 * [CPM R-CNN: Calibrating Point-guided Misalignment in Object Detection](https://arxiv.org/abs/2003.03570)  
-    ![]()
     Date: 2019.3.7
     Topic: **Object Detection**  
     Rating: $\star\star$  
