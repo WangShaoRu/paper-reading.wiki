@@ -1,5 +1,37 @@
 # Paper List
 
+## 2020.3.20
+* [PointINS: Point-based Instance Segmentation](https://arxiv.org/abs/2003.06148)  
+    ![]()
+    Date: 2019.3.13
+    Topic: **Object Detection**  
+    Rating: $\star\star\star$  
+    Intro: 
+    Authors&teams:   
+    Code: 
+    Contributions&Methods:  
+    * Cascade mapping module: Apply cascade stages with coarse-to-fine mapping ratios to refine proposals. 
+    * IoU scoring module & Resampling scoring module: Fuse cls scores with predicted IoUs and outputs of a classifier trained with refined RoIs & negative RoIs.
+
+    Introducer: Yangli
+
+
+## 2020.3.13
+* [CPM R-CNN: Calibrating Point-guided Misalignment in Object Detection](https://arxiv.org/abs/2003.03570)  
+    ![]()
+    Date: 2019.3.7
+    Topic: **Object Detection**  
+    Rating: $\star\star$  
+    Intro: Several modules to improve Grid RCNN
+    Authors&teams: Bin Zhu (Beijing University of Posts and Telecommunications)  
+    Code: 
+    Contributions&Methods:  
+    * Cascade mapping module: Apply cascade stages with coarse-to-fine mapping ratios to refine proposals. 
+    * IoU scoring module & Resampling scoring module: Fuse cls scores with predicted IoUs and outputs of a classifier trained with refined RoIs & negative RoIs.
+
+    Introducer: Yangli
+
+
 ## 2020.01.03
 
 - [Scale Match for Tiny Person Detection](https://arxiv.org/abs/1912.10664)
