@@ -1,5 +1,20 @@
 # Paper List
 
+## 2020.3.27
+* [Detection in Crowded Scenes: One Proposal, Multiple Predictions](https://arxiv.org/abs/2003.09163)  
+    Date: 2019.3.20   
+    Topic: **Object Detection**  
+    Rating: $\star\star\star$  
+    Intro: Multiple predictions from one proposal for detection in crowded scenes   
+    Authors&teams: Xuangeng Chu, Jian Sun(Peking University, MEGVII Technology)    
+    Code:    
+    Contributions&Methods:  
+    * For each proposal, predict a set of instances instead of a single instance.
+    * EMD loss is proposed to minimize the gap between the predictions and the set of matched gt instances.
+    * Set NMS: Skip the suppresstion between the predictions from the same proposal.
+
+    Introducer: Yangli
+
 ## 2020.3.20
 * [PointINS: Point-based Instance Segmentation](https://arxiv.org/abs/2003.06148)  
     Date: 2019.3.13   
