@@ -5,9 +5,9 @@
     Date: 2019.3.13
     Topic: **Object Detection**  
     Rating: $\star\star\star$  
-    Intro: Instance segmentation using instance-aware convolution
+    Intro: Instance segmentation using instance-aware convolution   
     Authors&teams: Lu Qi, Jian Sun, Jiaya Jia (The Chinese University of Hong Kong, MEGVII Technology, SmartMore)    
-    Code: 
+    Code:    
     Contributions&Methods:  
     * The instance-agnostic feature is generated from single-point feature by channel up-scaling and depth-to-space. The instance-aware weight is obtained using the predicted bbox information. Convolve the instance-agnostic feature with the instance-aware weight for mask prediction.
 
@@ -19,9 +19,9 @@
     Date: 2019.3.7
     Topic: **Object Detection**  
     Rating: $\star\star$  
-    Intro: Several modules to improve Grid RCNN
+    Intro: Several modules to improve Grid RCNN   
     Authors&teams: Bin Zhu (Beijing University of Posts and Telecommunications)  
-    Code: 
+    Code:    
     Contributions&Methods:  
     * Cascade mapping module: Apply cascade stages with coarse-to-fine mapping ratios to refine proposals. 
     * IoU scoring module & Resampling scoring module: Fuse cls scores with predicted IoUs and outputs of a classifier trained with refined RoIs & negative RoIs.
