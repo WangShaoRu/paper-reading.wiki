@@ -9,7 +9,7 @@
     Authors&teams: Xinlong Wang, Tao Kong(The University of Adelaide, ByteDance AI Lab)    
     Code: git.io/AdelaiDet   
     Contributions&Methods:  
-    * Mask branch is decoupled into a mask kernel branch and a mask feature branch. And then the mask for each grid is computed by convolving the mask kernel on the mask feature. 
+    * Mask branch is decoupled into a mask kernel branch and a mask feature branch. And then the mask is predicted by convolving the mask kernel on the mask feature. 
     * Matrix NMS: Constuct a decay factor for each prediction to approximate the suppression in NMS and achieve parallel computation.
 
     Introducer: Yangli
