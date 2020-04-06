@@ -1,6 +1,20 @@
 # Paper List
 
 ## 2020.3.27
+* [SOLOv2: Dynamic, Faster and Stronger](https://arxiv.org/abs/2003.10152)  
+    Date: 2019.3.23   
+    Topic: **Object Detection**  
+    Rating: $\star\star\star$  
+    Intro: Improve SOLO from mask learning and mask NMS   
+    Authors&teams: Xinlong Wang, Tao Kong(The University of Adelaide, ByteDance AI Lab)    
+    Code: git.io/AdelaiDet   
+    Contributions&Methods:  
+    * Mask branch is decoupled into a mask kernel branch and a mask feature branch. And then the mask for each grid is computed by convolving the mask kernel on the mask feature. 
+    * Matrix NMS: Constuct a decay factor for each prediction to approximate the suppression in NMS and achieve parallel computation.
+
+    Introducer: Yangli
+
+
 * [Detection in Crowded Scenes: One Proposal, Multiple Predictions](https://arxiv.org/abs/2003.09163)  
     Date: 2019.3.20   
     Topic: **Object Detection**  
