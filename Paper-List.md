@@ -2,21 +2,21 @@
 
 ## 2020.3.20
 * [PointINS: Point-based Instance Segmentation](https://arxiv.org/abs/2003.06148)  
-    Date: 2019.3.13
+    Date: 2019.3.13   
     Topic: **Object Detection**  
     Rating: $\star\star\star$  
     Intro: Instance segmentation using instance-aware convolution   
     Authors&teams: Lu Qi, Jian Sun, Jiaya Jia (The Chinese University of Hong Kong, MEGVII Technology, SmartMore)    
     Code:    
     Contributions&Methods:  
-    * The instance-agnostic feature is generated from single-point feature by channel up-scaling and depth-to-space. The instance-aware weight is obtained using the predicted bbox information. Convolve the instance-agnostic feature with the instance-aware weight for mask prediction.
+    * The instance-agnostic feature is generated from single-point feature by channel up-scaling and depth-to-space. The instance-aware weight is obtained by transforming the predicted bbox information. Convolve the instance-agnostic feature with the instance-aware weight for mask prediction.
 
     Introducer: Yangli
 
 
 ## 2020.3.13
 * [CPM R-CNN: Calibrating Point-guided Misalignment in Object Detection](https://arxiv.org/abs/2003.03570)  
-    Date: 2019.3.7
+    Date: 2019.3.7   
     Topic: **Object Detection**  
     Rating: $\star\star$  
     Intro: Several modules to improve Grid RCNN   
