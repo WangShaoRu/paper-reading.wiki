@@ -1,6 +1,19 @@
 # Paper List
 
 ## 2020.4.30
+* [NMS by Representative Region : Towards Crowded Pedestrian Detection by Proposal Pairing](https://arxiv.org/abs/2003.12729)  
+    Date: 2020.3.28   
+    Topic: **Crowded Pedestrian Detection**  
+    Rating: $\star\star\star$  
+    Intro: This paper proposes a novel Representative Region NMS (R2NMS) approach leveraging the less occluded visible parts, effectively removing the redundant boxes without bringing in many false positives. 
+    Authors&teams: Xin Huang(Waseda University)    
+    Code:  
+    Contributions&Methods:  
+    * a novel NMS method – R2NMS, to overcome the weakness of original NMS. 
+    * a Paired-Box Model (PBM) which simultaneously predicts both the full and visible boxes of a single pedestrian, and performs convenient feature integration of the two boxes
+    Introducer: LiZekun
+
+## 2020.4.30
 * [Stitcher: Feedback-driven Data Provider for Object Detection](https://arxiv.org/pdf/2004.12432)  
     Date: 2020.4.26   
     Topic: **Object Detection**  
