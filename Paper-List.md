@@ -10,7 +10,8 @@
     Code:  
     Contributions&Methods:  
     * a novel NMS method – R2NMS, to overcome the weakness of original NMS. 
-    * a Paired-Box Model (PBM) which simultaneously predicts both the full and visible boxes of a single pedestrian, and performs convenient feature integration of the two boxes
+    * a Paired-Box Model (PBM) which simultaneously predicts both the full and visible boxes of a single pedestrian, and performs convenient feature integration of the two boxes.
+  
     Introducer: LiZekun
 
 ## 2020.4.30
