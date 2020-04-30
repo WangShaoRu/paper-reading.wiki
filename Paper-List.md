@@ -1,5 +1,18 @@
 # Paper List
 
+## 2020.4.30
+* [Stitcher: Feedback-driven Data Provider for Object Detection](https://arxiv.org/pdf/2004.12432)  
+    Date: 2020.4.26   
+    Topic: **Object Detection**  
+    Rating: $\star\star\star$  
+    Intro: Stitcher, a feedback-driven data provider, which aims to train object detectors in a balanced way   
+    Authors&teams: Yukang Chen(NLPR)    
+    Code:  
+    Contributions&Methods:  
+    * We propose Stitcher, a feedback-driven data provider, that enhances the performance of object detection, by utilizing training loss in a feedback manner. 
+
+    Introducer: LiZekun
+
 ## 2020.3.27
 * [SOLOv2: Dynamic, Faster and Stronger](https://arxiv.org/abs/2003.10152)  
     Date: 2019.3.23   
